@@ -308,7 +308,7 @@ graph TD
 ## 🎧 Beyond the terminal
 
 <p align="center">
-  🎵 Music &nbsp;|&nbsp; 🏏 Cricket &nbsp;|&nbsp; 🤖 Robotics (built Arduino cars since 8th grade!) &nbsp;|&nbsp; 📖 Tech articles &nbsp;|&nbsp; 🎮 Gaming &nbsp;|&nbsp; ✈️ Travel &nbsp;|&nbsp; ☕ Chai-fuelled late-night builds
+  🎵 Music &nbsp;|&nbsp; 🤖 Robotics (built Arduino cars since 8th grade!) &nbsp;|&nbsp; 📖 Tech articles &nbsp;|&nbsp; 🎮 Gaming &nbsp;|&nbsp; ✈️ Travel &nbsp;|&nbsp; ☕ Chai-fuelled late-night builds
 </p>
 
 ---
