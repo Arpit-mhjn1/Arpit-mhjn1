@@ -1,6 +1,6 @@
 <!-- ═══════════════════ HEADER ═══════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0f1e,30:1e1b4b,65:4C1D95,100:7C3AED&height=220&text=Arpit%20Mahajan&fontColor=ffffff&fontSize=62&fontAlignY=38&animation=fadeIn&desc=Full%20Stack%20Python%20Developer%20%7C%20AI%20%26%20ML%20Engineer&descAlignY=58&descSize=18" width="100%" alt="Arpit Mahajan"/>
+  <img src="./assets/header.svg" width="100%" alt="Arpit Mahajan - Full Stack Python Developer & AI Engineer"/>
 </p>
 
 <p align="center">
@@ -296,10 +296,6 @@ graph TD
 </p>
 
 <p align="center">
-  <img width="97%" src="https://github-readme-activity-graph.vercel.app/graph?username=Arpit-mhjn1&bg_color=0a0f1e&color=c9d7e3&line=7C3AED&point=06B6D4&area=true&area_color=1e1b4b&hide_border=true&custom_title=Contribution%20Activity%20Graph" />
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Arpit-mhjn1/Arpit-mhjn1/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Arpit-mhjn1/Arpit-mhjn1/output/github-contribution-grid-snake.svg" />
@@ -344,5 +340,5 @@ graph TD
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:7C3AED,50:4C1D95,100:0a0f1e&text=Ship%20it.%20Learn%20from%20it.%20Make%20it%20better.&fontSize=16&fontColor=ffffff&fontAlignY=75" width="100%" alt="Footer" />
+  <img src="./assets/footer.svg" width="100%" alt="Ship it. Learn from it. Make it better." />
 </p>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 130" width="100%" fill="none">
+  <defs>
+    <linearGradient id="fBgGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#060918"/>
+      <stop offset="50%" stop-color="#2e1065"/>
+      <stop offset="100%" stop-color="#060918"/>
+    </linearGradient>
+    <linearGradient id="fWave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#7C3AED" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.35"/>
+    </linearGradient>
+    <clipPath id="fClip">
+      <rect x="0" y="0" width="1200" height="130" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .f-wave {
+      animation: fDrift 12s linear infinite;
+    }
+    @keyframes fDrift {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-600px); }
+    }
+  </style>
+
+  <g clip-path="url(#fClip)">
+    <rect width="1200" height="130" fill="url(#fBgGrad)"/>
+    <g class="f-wave">
+      <path d="M 0 0 L 1800 0 L 1800 45 Q 1650 75 1500 45 T 1200 45 T 900 45 T 600 45 T 300 45 T 0 45 Z" fill="url(#fWave1)"/>
+    </g>
+    <text x="600" y="88" text-anchor="middle" fill="#e2e8f0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="18" font-weight="600" letter-spacing="0.8">
+      Ship it. Learn from it. Make it better.
+    </text>
+    <rect x="0.75" y="0.75" width="1198.5" height="128.5" rx="13.5" fill="none" stroke="#7C3AED" stroke-opacity="0.3" stroke-width="1.5"/>
+  </g>
+</svg>
