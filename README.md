@@ -96,7 +96,7 @@ Hands-on work in Neural Networks, Deep Learning, NLP, Computer Vision and Data V
   <img src="https://img.shields.io/badge/🏅_Gold_Medal_—_PTU_Youth_Festival_2024-FFD700?style=for-the-badge&labelColor=0a0f1e" />
   <img src="https://img.shields.io/badge/👑_Best_Entrepreneur_—_World_Entrepreneur's_Day-7C3AED?style=for-the-badge&labelColor=0a0f1e" />
   <img src="https://img.shields.io/badge/🗣️_President_—_Students'_Debate_Team-06B6D4?style=for-the-badge&labelColor=0a0f1e" />
-  <img src="https://img.shields.io/badge/📋_Secretary_—_Entrepreneurship_Development_Cell-06B6D4?style=for-the-badge&labelColor=0a0f1e" />
+  <img src="https://img.shields.io/badge/📋_President_—_Entrepreneurship_Development_Cell-06B6D4?style=for-the-badge&labelColor=0a0f1e" />
 </p>
 
 ---
