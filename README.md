@@ -140,7 +140,7 @@ graph TD
 | 🤖 | **AI Interview Coach** | Mock interviews that adapt to your *exact* role using LangChain + Groq Llama 3 — structured JSON pipelines, zero schema failures, adaptive evaluation scoring. | `Python` · `LangChain` · `Groq Llama 3` · `Streamlit` | [↗ Demo](https://ainterviewpreperation.streamlit.app/) |
 | 📈 | **Stock Price Predictor** | 11,000+ AAPL historical data points → SMA 50/200 feature engineering → Random Forest with R² = 0.99 and 99.5% directional accuracy. | `Python` · `Scikit-Learn` · `yfinance` · `Matplotlib` | [↗ Repo](https://github.com/Arpit-mhjn1) |
 | 🔥 | **Forest Fire Predictor** | Full ML pipeline — EDA → feature engineering → Gradient Boosting → Streamlit deployment. Not a notebook: a live, deployed tool. | `Python` · `Scikit-Learn` · `Pandas` · `Seaborn` | [↗ Demo](https://algerian-forest-fire-prediction1.streamlit.app/) |
-| 💳 | **Loan Management System** | Production-structured Spring Boot backend — layered architecture, REST APIs, JWT auth, PostgreSQL. Built to reflect real enterprise Java patterns. | `Java` · `Spring Boot` · `PostgreSQL` · `Maven` | [↗ Repo](https://github.com/Arpit-mhjn1/Loan-Application-Management) |
+| 💳 | **CrimsonVault** | Production-structured Spring Boot backend — layered architecture, REST APIs, JWT auth, PostgreSQL. Built to reflect real enterprise Java patterns. | `JavaScript` · `Java` · `Spring Boot` · `PostgreSQL` · `Maven` | [↗ Live](https://crimsonvault-api.vercel.app/) |
 
 </div>
 
