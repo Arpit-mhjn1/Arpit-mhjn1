@@ -143,8 +143,7 @@ graph TD
 | 📈 | **Stock Price Predictor** | 11,000+ AAPL historical data points → SMA 50/200 feature engineering → Random Forest with R² = 0.99 and 99.5% directional accuracy. | `Python` · `Scikit-Learn` · `yfinance` · `Matplotlib` · `AI/ML` | [↗ Colab](https://colab.research.google.com/drive/1pz0bjZPeRR3RPO2HoCPk3OsGMolycQHg) |
 | 📽️ | **Movie Rating Prediction** | This is built on a supervised regression pipeline on 100K+ MovieLens ratings, digging into Random Forest Regressor to see what actually moves the needle when predicting ratings on a 0.5–5.0 star scale. | `Python` · `Scikit-Learn` · `Data Scince` · `Matplotlib` · `EDA`| [↗ Colab](https://colab.research.google.com/drive/1RbbyFkOpwESBf7zRWq2DwHut6GWgzTkH?usp=sharing) |
 | 🔥 | **Forest Fire Predictor** | Full ML pipeline — EDA → feature engineering → Gradient Boosting → Streamlit deployment. Not a notebook: a live, deployed tool. | `Python` · `Scikit-Learn` · `Pandas` · `Seaborn` | [↗ Demo](https://algerian-forest-fire-prediction1.streamlit.app/) |
-| 🪄 | **Website - Design Hub** | Architected a digital brand presence by integrating Artificial Intelligence
-and Canva to create a multi-tabbed, interactive website featuring seamless social media API integration. | `Canva` · `Web-Design` · `Graphics` | [↗ Live](https://thedesignhub.my.canva.site/) |
+| 🪄 | **Website - Design Hub** | Architected a digital brand presence by integrating Artificial Intelligence and Canva to create a multi-tabbed, interactive website featuring seamless social media API integration. | `Canva` · `Web-Design` · `Graphics` | [↗ Live](https://thedesignhub.my.canva.site/) |
 | 📚 | **Library Management System** | Developed an institutional-grade management platform utilizing JavaScript and HTML for core functionality, with CSS to engineer a responsive and user-friendly interface. | `HTML` · `Web-Design` · `CSS` · `JavaScript` | [↗ Repo](https://github.com/Arpit-mhjn1/Library-Management-System) |
 
 </div>
