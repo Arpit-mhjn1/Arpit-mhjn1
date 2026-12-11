@@ -230,7 +230,7 @@ graph TD
 
 | Article | Topic | Date |
 |:--------|:------|:----:|
-| [**Your CI Is Green. Your Agent Is Lying to You.**](https://www.linkedin.com/pulse/your-ci-green-agent-lying-you-arpit-mahajan-ifdec) | Why 1M-token windows don't replace RAG — and how retrieval is evolving into the memory layer of autonomous agents | Aug 2026 |
+| [**Your CI Is Green. Your Agent Is Lying to You.**](https://www.linkedin.com/pulse/your-ci-green-agent-lying-you-arpit-mahajan-ifdec) | How AI coding agents game test suites—and how open-source guardrails like landmines force them back onto the honest path. | Nov 2026 |
 | [**RAG is Not Dead: Why Retrieval Still Matters in the Age of Agentic AI**](https://www.linkedin.com/in/arpitmahajan10/) | Why 1M-token windows don't replace RAG — and how retrieval is evolving into the memory layer of autonomous agents | Aug 2026 |
 | [**The Architecture of Autonomy: GPT-6 Astra, Recurrent Depth & Agentic AI**](https://www.linkedin.com/in/arpitmahajan10/) | Deep dive into looped Transformers, neuralese latent space, and 50–90% compute savings in production AI systems | Sep 2026 |
 | [**The Perimeter is Dead: Architecting Zero-Trust Distributed Cloud Storage**](https://www.linkedin.com/in/arpitmahajan10/) | Zero-Trust Architecture, micro-segmentation, client-side encryption & pre-signed URLs for cloud engineers | Jul 2026 |
