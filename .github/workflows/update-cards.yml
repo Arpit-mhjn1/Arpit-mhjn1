@@ -1,0 +1,46 @@
+name: Update Profile Cards
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-cards:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install fonttools for pyftsubset
+        run: pip install --no-cache-dir fonttools
+
+      - name: Refresh contribution data JSON
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/fetch_contributions.py
+
+      - name: Render animated SVG cards
+        run: python scripts/build_cards.py
+
+      - name: Commit updated contribution data and SVG cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/contributions.json cards/
+          if git diff --cached --quiet; then
+            echo "No card changes to commit."
+          else
+            git commit -m "chore: refresh daily contribution data and SVG cards"
+            git push
+          fi
