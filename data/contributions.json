@@ -1,9 +1,9 @@
 {
   "username": "Arpit-mhjn1",
-  "generated_at": "2026-12-20T13:50:24+00:00",
-  "total_contributions": 564,
+  "generated_at": "2026-12-21T02:53:37+00:00",
+  "total_contributions": 566,
   "active_days": 84,
-  "total_days": 365,
+  "total_days": 366,
   "current_streak": 21,
   "longest_streak": 21,
   "busiest_day": {
@@ -69,7 +69,7 @@
     {
       "month": "2026-12",
       "label": "Dec",
-      "count": 215
+      "count": 217
     }
   ],
   "weeks": [
@@ -2000,8 +2000,13 @@
     [
       {
         "date": "2026-12-20",
-        "count": 14,
-        "level": 3
+        "count": 16,
+        "level": 4
+      },
+      {
+        "date": "2026-12-21",
+        "count": 0,
+        "level": 0
       }
     ]
   ],
@@ -2010,6 +2015,7 @@
       "stars": 4,
       "forks": 0,
       "language": "HTML",
+      "language_color": "#e34c26",
       "pushed_at": "2026-12-11T11:34:56Z",
       "url": "https://github.com/Arpit-mhjn1/clear-speak"
     },
@@ -2017,6 +2023,7 @@
       "stars": 6,
       "forks": 1,
       "language": "JavaScript",
+      "language_color": "#f1e05a",
       "pushed_at": "2026-12-20T11:20:07Z",
       "url": "https://github.com/Arpit-mhjn1/ai-research-platform"
     },
@@ -2024,6 +2031,7 @@
       "stars": 4,
       "forks": 0,
       "language": "Python",
+      "language_color": "#3572A5",
       "pushed_at": "2026-07-13T19:28:44Z",
       "url": "https://github.com/Arpit-mhjn1/ai-interview-coach"
     },
@@ -2031,6 +2039,7 @@
       "stars": 4,
       "forks": 0,
       "language": "Python",
+      "language_color": "#3572A5",
       "pushed_at": "2026-07-18T12:22:24Z",
       "url": "https://github.com/Arpit-mhjn1/algerian-forest-fire-prediction"
     },
@@ -2038,34 +2047,39 @@
       "stars": 4,
       "forks": 0,
       "language": "JavaScript",
+      "language_color": "#f1e05a",
       "pushed_at": "2026-12-16T16:09:00Z",
       "url": "https://github.com/Arpit-mhjn1/edc-event-manager"
     },
     "dropix": {
-      "stars": 3,
-      "forks": 0,
+      "stars": 4,
+      "forks": 1,
       "language": "HTML",
-      "pushed_at": "2026-12-20T13:10:05Z",
+      "language_color": "#e34c26",
+      "pushed_at": "2026-12-20T17:47:02Z",
       "url": "https://github.com/Arpit-mhjn1/dropix"
     },
     "News-Application": {
       "stars": 4,
       "forks": 1,
       "language": "Java",
+      "language_color": "#b07219",
       "pushed_at": "2026-12-13T15:24:36Z",
       "url": "https://github.com/Arpit-mhjn1/News-Application"
     },
     "stock-price-prediction": {
-      "stars": 1,
+      "stars": 2,
       "forks": 0,
       "language": "Jupyter Notebook",
+      "language_color": "#DA5B0B",
       "pushed_at": "2026-12-09T20:09:25Z",
       "url": "https://github.com/Arpit-mhjn1/stock-price-prediction"
     },
     "movie-rating-prediction": {
-      "stars": 1,
+      "stars": 2,
       "forks": 0,
       "language": "Jupyter Notebook",
+      "language_color": "#DA5B0B",
       "pushed_at": "2026-12-08T19:04:08Z",
       "url": "https://github.com/Arpit-mhjn1/movie-rating-prediction"
     },
@@ -2073,6 +2087,7 @@
       "stars": 4,
       "forks": 0,
       "language": "JavaScript",
+      "language_color": "#f1e05a",
       "pushed_at": "2026-06-28T20:22:21Z",
       "url": "https://github.com/Arpit-mhjn1/Library-Management-System"
     },
@@ -2080,6 +2095,7 @@
       "stars": 4,
       "forks": 0,
       "language": "HTML",
+      "language_color": "#e34c26",
       "pushed_at": "2026-12-19T18:27:14Z",
       "url": "https://github.com/Arpit-mhjn1/arpit-portfolio"
     }
