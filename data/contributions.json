@@ -1,10 +1,10 @@
 {
   "username": "Arpit-mhjn1",
-  "generated_at": "2026-12-26T03:37:09+00:00",
-  "total_contributions": 600,
-  "active_days": 88,
-  "total_days": 371,
-  "current_streak": 2,
+  "generated_at": "2026-12-27T03:05:39+00:00",
+  "total_contributions": 606,
+  "active_days": 89,
+  "total_days": 365,
+  "current_streak": 3,
   "longest_streak": 23,
   "busiest_day": {
     "date": "2026-03-15",
@@ -69,47 +69,10 @@
     {
       "month": "2026-12",
       "label": "Dec",
-      "count": 251
+      "count": 257
     }
   ],
   "weeks": [
-    [
-      {
-        "date": "2025-12-21",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-22",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-23",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-24",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-25",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-26",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-27",
-        "count": 0,
-        "level": 0
-      }
-    ],
     [
       {
         "date": "2025-12-28",
@@ -2030,6 +1993,13 @@
       },
       {
         "date": "2026-12-26",
+        "count": 6,
+        "level": 2
+      }
+    ],
+    [
+      {
+        "date": "2026-12-27",
         "count": 0,
         "level": 0
       }
