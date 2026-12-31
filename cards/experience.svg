@@ -94,7 +94,7 @@
       <!-- Date badge -->
       <rect x="742.2" y="74" width="123.8" height="21" rx="10.5" fill="#09090b" stroke="#ffffff" stroke-opacity="0.12"/>
       <circle cx="754.2" cy="85" r="3.2" fill="#10b981" class="live-dot"/>
-      <text x="763.2" y="88" fill="#e2e8f0" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" font-weight="600">Nov 2026 – Present</text>
+      <text x="763.2" y="88" fill="#e2e8f0" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" font-weight="600">Nov 2026 – Dec 2026</text>
 
       <!-- Skill pills & location -->
       <rect x="799.6" y="99" width="66.4" height="18" rx="5" fill="#09090b" stroke="#ffffff" stroke-opacity="0.10"/><text x="832.8" y="111" text-anchor="middle" fill="#94a3b8" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.8" font-weight="600">Automation</text><rect x="746.9" y="99" width="46.8" height="18" rx="5" fill="#09090b" stroke="#ffffff" stroke-opacity="0.10"/><text x="770.2" y="111" text-anchor="middle" fill="#94a3b8" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.8" font-weight="600">Python</text>
